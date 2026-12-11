@@ -1,0 +1,22 @@
+{
+    global:
+        tcppunch_context_set_log_callback;
+        tcppunch_context_set_log_level;
+        tcppunch_context_create;
+        tcppunch_context_get_af;
+        tcppunch_context_get_bind_port;
+        tcppunch_context_set_obfuscation_keyset;
+        tcppunch_context_set_bind_interface;
+        tcppunch_context_set_bind_ip;
+        tcppunch_context_get_bind_ip;
+        tcppunch_context_get_bind_interface;
+        tcppunch_context_set_nat_class;
+        tcppunch_context_set_upnp_mappings;
+        tcppunch_context_listen;
+        tcppunch_context_connect_peer;
+        tcppunch_context_cancel;
+        tcppunch_context_destroy;
+        tcppunch_gather_local_candidates;
+    local:
+        *;
+};
